@@ -19,8 +19,8 @@ The website presents information about NIT Meghalaya, including its departments,
 ## ✨ Features
 
 - 📱 Responsive design for desktop, tablet, and mobile
-- 🌙 Dark/Light mode
-- 🧭 Responsive navigation menu
+- 🌙 It has both Dark/Light mode
+- 🧭 It has Responsive navigation menu
 - 🏫 About NIT Meghalaya section
 - 🎓 Departments section with filtering
 - 📚 Academics section
