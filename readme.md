@@ -12,7 +12,7 @@ This project is a frontend web development project created to practice and demon
 - Responsive web design
 - DOM manipulation
 - CSS animations and transitions
-- Interactive UI components
+- It has Interactive UI components
 
 The website presents information about NIT Meghalaya, including its departments, academics, student life, and campus-related information in a modern interface.
 
